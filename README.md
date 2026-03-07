@@ -1,5 +1,6 @@
 <h1>🛒 E-Commerce Admin Dashboard</h1>
-<img src="https://media.discordapp.net/attachments/1442585677496713297/1471958246322475140/Design_sans_titre.png?ex=6990d371&is=698f81f1&hm=0027c14659e94e5b8dab3b703cc0c7bce9794cb258c7695e8f1d0052e80a326c&=&format=webp&quality=lossless&width=1823&height=800"></img>
+<img width="1915" height="841" alt="work4" src="https://github.com/user-attachments/assets/3b22a8c0-49f6-479f-9121-7c6ed40f1cbb" />
+
 <p>
 A complete e-commerce admin dashboard built using 
 <strong>Laravel, PHP, MySQL, HTML, CSS, and JavaScript</strong>.
